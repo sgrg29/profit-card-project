@@ -1,32 +1,42 @@
-import autumImg from '../../assets/images/Autum.jpeg';
+import Card from './Card';
 import classes from './CardItem.module.css';
-export default function CardItem(){
+//export default function CardItem(props){
+export default function CardItem({
+    name, 
+    autumImg, 
+    email, 
+    location, 
+    experience,
+    role,
+}){
+    //console.log(props);
     return(
-        <div className={classes.card}>
+        <Card>
+        
             <div className={classes.header}>
                 <img className={classes.avatar} src={autumImg} alt='profile avatar'/>
                 
                 <div className={classes.userInfo}>
-                    <h2 className={classes.name}>John Doe</h2>
-                    <p className={classes.role}>Frontend developer</p>
+                    <h2 className={classes.name}>{name}</h2>
+                    <p className={classes.role}>{role}</p>
                 </div>
             </div>
             <div className={classes.details}>
                 <div className={classes.detailItem}>
                 <span className={classes.label}>Email:</span>
-                <span>john@example.com</span>
+                <span>{email}</span>
                 </div>
                 <div className={classes.detailItem}>
                     <span className={classes.label}>Location:</span>
-                    <span>Kathmandu, Nepal</span>
+                    <span>{location}</span>
                 </div>
                 <div className={classes.detailItem}>
                     <span className={classes.label}>Experience:</span>
-                    <span>3 Years</span>
+                    <span>{experience}</span>
                 </div>
             </div>
             <button className={classes.button}>View More</button>
-        </div>
+        </Card>
         
     );
 }

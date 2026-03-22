@@ -1,18 +1,12 @@
 import Header from './components/Header';
-import CardItem from './components/card/CardItem';
 import Footer from './components/Footer';
+import CardList from './components/card/CardList';
 
 function App(){
   return (
     <>
       <Header/>
-      <main>
-        <CardItem/>
-        <CardItem/>
-        <CardItem/>
-        <CardItem/>
-      </main>
-      
+      <CardList/>
       <Footer/>
     </>
   );
